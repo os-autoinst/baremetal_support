@@ -3,7 +3,7 @@ name = "baremetal_support"
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
-    "bottle>=0.13.4",
+    "bottle>=0.13.5",
     "requests>=2.34.2",
     "openqa_client",
     "cfg_load",
@@ -12,7 +12,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "ruff==0.17.6",
-    "ty>=0.0.108",
+    "ty>=0.0.113",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "codecov",
