@@ -23,7 +23,13 @@ line-length = 120
 preview = true
 
 [tool.ruff.lint]
+# Preview rules are selected by exact code so ruff bumps cannot add rules
+explicit-preview-rules = true
 extend-select = [
+    # preview rules relied on by this project and its suppressions
+    "DOC102", "DOC201", "DOC202", "DOC402", "DOC403", "DOC501", "DOC502",
+    "E303", "FURB189", "PLC1901", "PLR0904", "PLR0914", "PLR6104", "PLR6201",
+    "PLR6301", "PLW0717", "PLW1514", "RUF050",
     "E", "F", "D", "Q", "PL",
     "debugger", "TD", "W", "I", "ERA", "B", "SIM", "C4", "T10", "FIX",
     "ISC", "ICN", "INP", "PIE", "T20", "RSE", "RET", "SLF", "FURB", "EXE",
